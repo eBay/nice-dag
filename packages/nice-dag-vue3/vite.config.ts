@@ -10,7 +10,7 @@ export default defineConfig({
     outDir: './lib',
     lib: {
       entry: resolve(__dirname, 'src/index.ts'),
-      formats: ['es'],
+      formats: ['es', 'cjs'],
       fileName: 'index'
     },
     rollupOptions: {
